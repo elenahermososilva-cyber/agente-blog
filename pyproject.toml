@@ -1,7 +1,7 @@
 [project]
 name = "agente-blog"
 version = "0.1.0"
-description = "Add your description here"
+description = "Agente de IA con Ollama y MCP que redacta borradores para un blog de robótica"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
