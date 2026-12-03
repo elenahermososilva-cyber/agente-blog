@@ -64,6 +64,6 @@ uv run agente_con_mcp.py
 
 ## 👩‍💻 Autora
 
-**Elena Hermoso Silva**: [LinkedIn](https://www.linkedin.com/in/elena-hermoso-silva-252bab366/) · [GitHub](https://github.com/elenahermososilva-cyber)
+**Elena Hermoso Silva**: [LinkedIn](https://www.linkedin.com/in/elenahermososilva/) · [GitHub](https://github.com/elenahermososilva-cyber)
 
 Proyecto realizado en el Máster de FP en Inteligencia Artificial y Big Data (CPIFP Alan Turing, Málaga).
